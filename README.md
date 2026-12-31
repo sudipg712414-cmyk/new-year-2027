@@ -174,10 +174,6 @@ button:active {
     With Love, Your Friend ❤️
   </div>
 
-  <button onclick="shareWhatsApp()">
-    💚 Share on WhatsApp
-  </button>
-
   <div class="footer">
     ✨ A New Year • A New Beginning • New Dreams ✨
   </div>
